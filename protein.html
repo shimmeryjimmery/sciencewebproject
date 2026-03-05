@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protein</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul class="sidebar">
+            <li onclick=hideSidebar><a href="protein.html"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#e3e3e3"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+            <li><a href="carbs.html">Carbohydrates</a></li>
+            <li><a href="lipids.html">Lipids</a></li>
+            <li><a href="protein.html">Proteins</a></li>
+            <li><a href="nucleic.html">Nucleic Acids</a></li>
+        </ul>
+        <ul>
+            <li><a href="index.html">Menu</a></li>
+            <li class="hideOnMobile"><a href="carbs.html">Carbohydrates</a></li>
+            <li class="hideOnMobile"><a href="lipids.html">Lipids</a></li>
+            <li class="hideOnMobile"><a href="protein.html">Proteins</a></li>
+            <li class="hideOnMobile"><a href="nucleic.html">Nucleic Acids</a></li>
+            <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#e3e3e3"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+        </ul>
+    </nav>
+
+    <script>
+        function showSidebar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'flex'
+        }
+        function hideSidebar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'none'
+        }
+    </script>
+
+    <h1 style="text-align: center;">Proteins</h1>
+
+    <div class="container">
+        <div class="itemright">
+<b>Structure:</b>
+<ul>
+<li>Made of carbon, hydrogen, oxygen, and nitrogen</li>
+<li>Built from amino acids</li>
+<li>Fold into specific 3D shapes</li>
+</ul>
+        </div>
+    <div class="itemleft">
+<b>Functions:</b>
+<ul>
+<li>Build and repair body tissues</li>
+<li>Act as enzymes (speed up chemical reactions)</li>
+<li>Transport substances (like oxygen)</li>
+<li>Help in immune defense (antibodies)</li>
+</div>
+</ul>
+        </div>
+    </div>
+    <div class="container">
+        <div class="itemright">
+<b>Examples:</b>
+<ul>
+<li>Hemoglobin - carries oxygen</li>
+<li>Enzymes - speed up reactions</li>
+<li>Keratin - hair and nails</li>
+<li>Antibodies - fight infections </li>
+</ul>
+        </div>
+        <div class="itemleft">
+<b>Sources:</b>
+Eggs, meat, fish, beans, dairy
+<div>
+<img class="button" height="200px" width="200px" src="PROTEINSSHUTTERSHOCK.avif" alt="">
+</div>
+</div>
+    </div>
+
+</body>
+</html>

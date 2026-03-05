@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lipids</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul class="sidebar">
+            <li onclick=hideSidebar><a href="lipids.html"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#e3e3e3"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+            <li><a href="carbs.html">Carbohydrates</a></li>
+            <li><a href="lipids.html">Lipids</a></li>
+            <li><a href="protein.html">Proteins</a></li>
+            <li><a href="nucleic.html">Nucleic Acids</a></li>
+        </ul>
+        <ul>
+            <li><a href="index.html">Menu</a></li>
+            <li class="hideOnMobile"><a href="carbs.html">Carbohydrates</a></li>
+            <li class="hideOnMobile"><a href="lipids.html">Lipids</a></li>
+            <li class="hideOnMobile"><a href="protein.html">Proteins</a></li>
+            <li class="hideOnMobile"><a href="nucleic.html">Nucleic Acids</a></li>
+            <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#e3e3e3"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+        </ul>
+    </nav>
+
+    <script>
+        function showSidebar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'flex'
+        }
+        function hideSidebar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'none'
+        }
+    </script>
+
+    <h1 style="text-align: center;">Lipids</h2>
+
+    <div class="container">
+        <div class="itemright">
+<b>Structure:</b>
+<ul>
+<li>Glucose - quick energy</li>
+<li>Made of carbon, hydrogen, and oxygen</li>
+<li>Not soluble in water (hydrophobic)</li>
+</ul>
+        </div>
+        <div class="itemleft">
+<b>Functions:</b>
+<li>Long-term energy storage</li>
+<li>Insulation (keeps body warm)</li>
+<li>Protect organs</li>
+<li>Form cell membranes</li>
+</ul>
+        </div>
+        </div>
+        <div class="container">
+        <div class="itemright">
+<b>Examples:</b>
+<ul>
+<li>Fats</li>
+<li>Oils</li>
+<li>Waxes</li>
+<li>Phospholipids (cell membrane)</li>
+<li>Steroids (like hormones) </li>
+</ul>
+</div>
+<div class="itemleft">
+    <b>Sources:</b>
+    <ul>
+        <li>butter, oil. nuts, avocado, meat</li>
+    </ul>
+        <img height="200px" src="LIPIDSSHUTTERSHOCK.jpg" alt="">
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biomolecules</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul class="sidebar">
+            <li onclick=hideSidebar><a href="index.html"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#e3e3e3"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+            <li><a href="carbs.html">Carbohydrates</a></li>
+            <li><a href="lipids.html">Lipids</a></li>
+            <li><a href="protein.html">Proteins</a></li>
+            <li><a href="nucleic.html">Nucleic Acids</a></li>
+        </ul>
+        <ul>
+            <li><a href="index.html">Menu</a></li>
+            <li class="hideOnMobile"><a href="carbs.html">Carbohydrates</a></li>
+            <li class="hideOnMobile"><a href="lipids.html">Lipids</a></li>
+            <li class="hideOnMobile"><a href="protein.html">Proteins</a></li>
+            <li class="hideOnMobile"><a href="nucleic.html">Nucleic Acids</a></li>
+            <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#e3e3e3"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+        </ul>
+    </nav>
+
+    <script>
+        function showSidebar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'flex'
+        }
+        function hideSidebar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'none'
+        }
+    </script>
+    <h1 style="text-align: center;">An Introduction to Biomolecules </h1>
+    
+    
+    <div class="container">
+        <div class="item">
+            <b>Biomolecules</b> are essential organic compounds produced by living organisms, primarily composed of carbon, hydrogen, oxygen, nitrogen, phosphorus, and sulfur. They are the fundamental building blocks of life, forming cellular structures and facilitating critical metabolic processes. The four major classes are <i>carbohydrates, lipids, proteins</i>, and <i>nucleic acids</i>.
+            <div class="contents">
+            <div>
+                <img width="198px" src="carbohydrates.png" alt="">
+                <img width="200px" src="Lipids.png" alt="">
+                <img width="200px" src="Proteins.png" alt="">
+                <img width="200px" src="Nucleotide.png" alt="">
+            </div>
+        </div>
+        </div>
+    </div>
+    <h1 style="text-align: center;">Final Thoughts and Remarks</h2>
+        
+
+        <div class="remarks">
+            "My experiences in making the biomolecules webpage was a rollercoaster of emotions, from confusion and slight frustrations to having a further in-depth understanding of many of the lines of codes that have been used for this project. What I have reflected upon from doing this is the rekindled passion of creating something out of strings of text that hold values and functions that results in a satisfactory outcome."<br> <br>
+
+            "Being part of the biomolecules interactive webpage project helped me realize that even simple contributions matter. Although I only provided the descriptions, structures, and functions of proteins, carbohydrates, lipids, and nucleic acids, I learned that accurate and organized content is essential to make the website meaningful."
+
+        </div>
+
+    <div class="container">
+    <div style="text-align: center;" class="credits">
+        <b>Created <b>by Andre James A. Mercado and Josrick E. Catindig</b> <br>
+            Background GIF by <a href="https://giphy.com/nasa">NASA</a> <br>
+            Four Main Biomolecules from <a href="https://www.labxchange.org/library/items/lb:LabXchange:6998f7a4:html:1">LabXchange</a><br>
+            Carbohydrates Source Image from <a href="https://www.livescience.com/51976-carbohydrates.html">LiveScience</a><br>
+            Lipids Source Image from <a href="https://www.yourdictionary.com/articles/lipids-examples-functions">YourDictionary</a><br>
+            Proteins Source Image from <a href="https://nutritionsource.hsph.harvard.edu/what-should-you-eat/protein/">Harvard T.H Chan</a><br>
+            Nucleic Acids Examples Image from <a href="https://www.thoughtco.com/anne-marie-helmenstine-ph-d-601916">ThoughtCo.</a>
+        </div>
+    </div>
+</body>
+</html>
